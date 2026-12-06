@@ -1,0 +1,1 @@
+{"name":"tec-music","version":"0.1.0","private":true,"description":"Plataforma de ensino musical com IA","main":"server.js","scripts":{"start":"node server.js","test":"node smoke.js"},"engines":{"node":">=20"},"dependencies":{"bcryptjs":"^3.0.3","better-sqlite3":"^13.2.0","express":"^5.3.0","jsonwebtoken":"^9.0.3"}}
